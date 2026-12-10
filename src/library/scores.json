@@ -1,0 +1,1373 @@
+[
+  {
+    "id": "afterglow",
+    "title": "AFTERGLOW",
+    "artist": "Aoi Kisaragi",
+    "album": "Monochrome Diaries",
+    "duration": 107.112,
+    "lyrics": [
+      {
+        "start": 5.611,
+        "end": 9.518,
+        "text": "Light on the windowsill",
+        "translation": "微光落在窗台",
+        "words": [
+          {
+            "start": 5.611,
+            "end": 6.003,
+            "text": "Light "
+          },
+          {
+            "start": 6.501,
+            "end": 6.88,
+            "text": "on "
+          },
+          {
+            "start": 7.39,
+            "end": 7.59,
+            "text": "the "
+          },
+          {
+            "start": 8.28,
+            "end": 9.04,
+            "text": "windowsill"
+          }
+        ]
+      },
+      {
+        "start": 11.193,
+        "end": 15.1,
+        "text": "Dust in the morning air",
+        "translation": "尘埃浮在晨光里",
+        "words": [
+          {
+            "start": 11.193,
+            "end": 11.537,
+            "text": "Dust "
+          },
+          {
+            "start": 11.904,
+            "end": 12.249,
+            "text": "in "
+          },
+          {
+            "start": 12.616,
+            "end": 12.816,
+            "text": "the "
+          },
+          {
+            "start": 13.328,
+            "end": 13.929,
+            "text": "morning "
+          },
+          {
+            "start": 14.039,
+            "end": 14.402,
+            "text": "air"
+          }
+        ]
+      },
+      {
+        "start": 16.774,
+        "end": 20.681,
+        "text": "Your shadow crosses mine",
+        "translation": "你的影子与我交叠",
+        "words": [
+          {
+            "start": 16.774,
+            "end": 17.268,
+            "text": "Your "
+          },
+          {
+            "start": 17.664,
+            "end": 18.315,
+            "text": "shadow "
+          },
+          {
+            "start": 18.553,
+            "end": 19.247,
+            "text": "crosses "
+          },
+          {
+            "start": 19.443,
+            "end": 19.853,
+            "text": "mine"
+          }
+        ]
+      },
+      {
+        "start": 22.356,
+        "end": 26.263,
+        "text": "Then disappears",
+        "translation": "继而消散",
+        "words": [
+          {
+            "start": 22.356,
+            "end": 22.644,
+            "text": "Then "
+          },
+          {
+            "start": 24.135,
+            "end": 24.888,
+            "text": "disappears"
+          }
+        ]
+      },
+      {
+        "start": 27.937,
+        "end": 31.844,
+        "text": "Leave the curtains open",
+        "translation": "让窗帘敞开",
+        "words": [
+          {
+            "start": 27.937,
+            "end": 28.321,
+            "text": "Leave "
+          },
+          {
+            "start": 28.827,
+            "end": 29.027,
+            "text": "the "
+          },
+          {
+            "start": 29.716,
+            "end": 30.236,
+            "text": "curtains "
+          },
+          {
+            "start": 30.606,
+            "end": 31.072,
+            "text": "open"
+          }
+        ]
+      },
+      {
+        "start": 33.518,
+        "end": 37.425,
+        "text": "Let the colors fade",
+        "translation": "任色彩褪去",
+        "words": [
+          {
+            "start": 33.518,
+            "end": 33.786,
+            "text": "Let "
+          },
+          {
+            "start": 34.408,
+            "end": 34.608,
+            "text": "the "
+          },
+          {
+            "start": 35.297,
+            "end": 35.791,
+            "text": "colors "
+          },
+          {
+            "start": 36.187,
+            "end": 36.581,
+            "text": "fade"
+          }
+        ]
+      },
+      {
+        "start": 39.1,
+        "end": 43.007,
+        "text": "In the quiet afterglow",
+        "translation": "在静谧的余晖里",
+        "words": [
+          {
+            "start": 39.1,
+            "end": 39.444,
+            "text": "In "
+          },
+          {
+            "start": 39.989,
+            "end": 40.189,
+            "text": "the "
+          },
+          {
+            "start": 40.879,
+            "end": 41.288,
+            "text": "quiet "
+          },
+          {
+            "start": 41.768,
+            "end": 42.587,
+            "text": "afterglow"
+          }
+        ]
+      },
+      {
+        "start": 44.681,
+        "end": 48.588,
+        "text": "Something of you stays",
+        "translation": "还留着你的气息",
+        "words": [
+          {
+            "start": 44.681,
+            "end": 45.379,
+            "text": "Something "
+          },
+          {
+            "start": 45.571,
+            "end": 45.898,
+            "text": "of "
+          },
+          {
+            "start": 46.46,
+            "end": 46.825,
+            "text": "you "
+          },
+          {
+            "start": 47.35,
+            "end": 47.953,
+            "text": "stays"
+          }
+        ]
+      },
+      {
+        "start": 55.844,
+        "end": 59.751,
+        "text": "Rain on the empty street",
+        "translation": "雨落在空荡的街上",
+        "words": [
+          {
+            "start": 55.844,
+            "end": 56.311,
+            "text": "Rain "
+          },
+          {
+            "start": 56.556,
+            "end": 56.935,
+            "text": "on "
+          },
+          {
+            "start": 57.267,
+            "end": 57.467,
+            "text": "the "
+          },
+          {
+            "start": 57.979,
+            "end": 58.567,
+            "text": "empty "
+          },
+          {
+            "start": 58.69,
+            "end": 59.077,
+            "text": "street"
+          }
+        ]
+      },
+      {
+        "start": 61.425,
+        "end": 65.332,
+        "text": "Steam from a paper cup",
+        "translation": "纸杯升起薄雾",
+        "words": [
+          {
+            "start": 61.425,
+            "end": 61.921,
+            "text": "Steam "
+          },
+          {
+            "start": 62.137,
+            "end": 62.489,
+            "text": "from "
+          },
+          {
+            "start": 62.849,
+            "end": 63.056,
+            "text": "a "
+          },
+          {
+            "start": 63.56,
+            "end": 63.972,
+            "text": "paper "
+          },
+          {
+            "start": 64.272,
+            "end": 64.572,
+            "text": "cup"
+          }
+        ]
+      },
+      {
+        "start": 67.007,
+        "end": 70.914,
+        "text": "One more forgotten song",
+        "translation": "又一首遗忘的歌",
+        "words": [
+          {
+            "start": 67.007,
+            "end": 67.438,
+            "text": "One "
+          },
+          {
+            "start": 67.896,
+            "end": 68.431,
+            "text": "more "
+          },
+          {
+            "start": 68.786,
+            "end": 69.466,
+            "text": "forgotten "
+          },
+          {
+            "start": 69.675,
+            "end": 70.101,
+            "text": "song"
+          }
+        ]
+      },
+      {
+        "start": 72.588,
+        "end": 76.495,
+        "text": "Is waking up",
+        "translation": "正在醒来",
+        "words": [
+          {
+            "start": 72.588,
+            "end": 72.954,
+            "text": "Is "
+          },
+          {
+            "start": 73.774,
+            "end": 74.356,
+            "text": "waking "
+          },
+          {
+            "start": 74.96,
+            "end": 75.258,
+            "text": "up"
+          }
+        ]
+      },
+      {
+        "start": 78.17,
+        "end": 82.077,
+        "text": "Leave the curtains open",
+        "translation": "让窗帘敞开",
+        "words": [
+          {
+            "start": 78.17,
+            "end": 78.554,
+            "text": "Leave "
+          },
+          {
+            "start": 79.059,
+            "end": 79.259,
+            "text": "the "
+          },
+          {
+            "start": 79.949,
+            "end": 80.468,
+            "text": "curtains "
+          },
+          {
+            "start": 80.838,
+            "end": 81.305,
+            "text": "open"
+          }
+        ]
+      },
+      {
+        "start": 83.751,
+        "end": 87.658,
+        "text": "Through the silver haze",
+        "translation": "穿过银色薄雾",
+        "words": [
+          {
+            "start": 83.751,
+            "end": 84.196,
+            "text": "Through "
+          },
+          {
+            "start": 84.64,
+            "end": 84.84,
+            "text": "the "
+          },
+          {
+            "start": 85.53,
+            "end": 86.172,
+            "text": "silver "
+          },
+          {
+            "start": 86.42,
+            "end": 86.883,
+            "text": "haze"
+          }
+        ]
+      },
+      {
+        "start": 89.332,
+        "end": 93.239,
+        "text": "In the quiet afterglow",
+        "translation": "在静谧的余晖里",
+        "words": [
+          {
+            "start": 89.332,
+            "end": 89.677,
+            "text": "In "
+          },
+          {
+            "start": 90.222,
+            "end": 90.422,
+            "text": "the "
+          },
+          {
+            "start": 91.111,
+            "end": 91.521,
+            "text": "quiet "
+          },
+          {
+            "start": 92.001,
+            "end": 92.819,
+            "text": "afterglow"
+          }
+        ]
+      },
+      {
+        "start": 94.914,
+        "end": 98.821,
+        "text": "Something of us stays",
+        "translation": "还留着我们的气息",
+        "words": [
+          {
+            "start": 94.914,
+            "end": 95.611,
+            "text": "Something "
+          },
+          {
+            "start": 95.803,
+            "end": 96.131,
+            "text": "of "
+          },
+          {
+            "start": 96.693,
+            "end": 97.064,
+            "text": "us "
+          },
+          {
+            "start": 97.582,
+            "end": 98.185,
+            "text": "stays"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "night-drive",
+    "title": "NIGHT DRIVE",
+    "artist": "Rei Amamiya",
+    "album": "Midnight Transit",
+    "duration": 88.752,
+    "lyrics": [
+      {
+        "start": 4.645,
+        "end": 8.395,
+        "text": "Last train left the station",
+        "translation": "末班车驶出站台",
+        "words": [
+          {
+            "start": 4.645,
+            "end": 5.163,
+            "text": "Last "
+          },
+          {
+            "start": 5.338,
+            "end": 5.827,
+            "text": "train "
+          },
+          {
+            "start": 6.03,
+            "end": 6.473,
+            "text": "left "
+          },
+          {
+            "start": 6.722,
+            "end": 7.018,
+            "text": "the "
+          },
+          {
+            "start": 7.415,
+            "end": 8.052,
+            "text": "station"
+          }
+        ]
+      },
+      {
+        "start": 9.261,
+        "end": 13.011,
+        "text": "Headlights split the rain",
+        "translation": "车灯划开雨幕",
+        "words": [
+          {
+            "start": 9.261,
+            "end": 10.057,
+            "text": "Headlights "
+          },
+          {
+            "start": 10.126,
+            "end": 10.521,
+            "text": "split "
+          },
+          {
+            "start": 10.992,
+            "end": 11.287,
+            "text": "the "
+          },
+          {
+            "start": 11.857,
+            "end": 12.468,
+            "text": "rain"
+          }
+        ]
+      },
+      {
+        "start": 13.876,
+        "end": 17.626,
+        "text": "Radio without a signal",
+        "translation": "收音机失去讯号",
+        "words": [
+          {
+            "start": 13.876,
+            "end": 14.611,
+            "text": "Radio "
+          },
+          {
+            "start": 14.742,
+            "end": 15.234,
+            "text": "without "
+          },
+          {
+            "start": 15.607,
+            "end": 15.842,
+            "text": "a "
+          },
+          {
+            "start": 16.472,
+            "end": 17.068,
+            "text": "signal"
+          }
+        ]
+      },
+      {
+        "start": 18.492,
+        "end": 22.242,
+        "text": "Take the road again",
+        "translation": "再度驶上公路",
+        "words": [
+          {
+            "start": 18.492,
+            "end": 18.928,
+            "text": "Take "
+          },
+          {
+            "start": 19.357,
+            "end": 19.653,
+            "text": "the "
+          },
+          {
+            "start": 20.222,
+            "end": 20.754,
+            "text": "road "
+          },
+          {
+            "start": 21.088,
+            "end": 21.569,
+            "text": "again"
+          }
+        ]
+      },
+      {
+        "start": 23.107,
+        "end": 26.857,
+        "text": "Every passing window",
+        "translation": "每一扇掠过的窗",
+        "words": [
+          {
+            "start": 23.107,
+            "end": 23.543,
+            "text": "Every "
+          },
+          {
+            "start": 24.261,
+            "end": 24.835,
+            "text": "passing "
+          },
+          {
+            "start": 25.415,
+            "end": 25.879,
+            "text": "window"
+          }
+        ]
+      },
+      {
+        "start": 27.722,
+        "end": 31.472,
+        "text": "Holds another sky",
+        "translation": "都藏着另一片天",
+        "words": [
+          {
+            "start": 27.722,
+            "end": 28.169,
+            "text": "Holds "
+          },
+          {
+            "start": 28.876,
+            "end": 29.335,
+            "text": "another "
+          },
+          {
+            "start": 30.03,
+            "end": 30.531,
+            "text": "sky"
+          }
+        ]
+      },
+      {
+        "start": 32.338,
+        "end": 36.088,
+        "text": "We could drive forever",
+        "translation": "我们可以一直向前",
+        "words": [
+          {
+            "start": 32.338,
+            "end": 32.67,
+            "text": "We "
+          },
+          {
+            "start": 33.203,
+            "end": 33.524,
+            "text": "could "
+          },
+          {
+            "start": 34.068,
+            "end": 34.569,
+            "text": "drive "
+          },
+          {
+            "start": 34.934,
+            "end": 35.49,
+            "text": "forever"
+          }
+        ]
+      },
+      {
+        "start": 36.953,
+        "end": 40.703,
+        "text": "While the lights go by",
+        "translation": "任灯火从旁流过",
+        "words": [
+          {
+            "start": 36.953,
+            "end": 37.352,
+            "text": "While "
+          },
+          {
+            "start": 37.645,
+            "end": 37.941,
+            "text": "the "
+          },
+          {
+            "start": 38.338,
+            "end": 38.928,
+            "text": "lights "
+          },
+          {
+            "start": 39.03,
+            "end": 39.512,
+            "text": "go "
+          },
+          {
+            "start": 39.722,
+            "end": 40.177,
+            "text": "by"
+          }
+        ]
+      },
+      {
+        "start": 46.184,
+        "end": 49.934,
+        "text": "Red lights on the river",
+        "translation": "红灯映在河面",
+        "words": [
+          {
+            "start": 46.184,
+            "end": 46.64,
+            "text": "Red "
+          },
+          {
+            "start": 46.876,
+            "end": 47.466,
+            "text": "lights "
+          },
+          {
+            "start": 47.568,
+            "end": 47.815,
+            "text": "on "
+          },
+          {
+            "start": 48.261,
+            "end": 48.556,
+            "text": "the "
+          },
+          {
+            "start": 48.953,
+            "end": 49.448,
+            "text": "river"
+          }
+        ]
+      },
+      {
+        "start": 50.799,
+        "end": 54.549,
+        "text": "White lines under wheels",
+        "translation": "白线滑过车轮",
+        "words": [
+          {
+            "start": 50.799,
+            "end": 51.217,
+            "text": "White "
+          },
+          {
+            "start": 51.665,
+            "end": 52.269,
+            "text": "lines "
+          },
+          {
+            "start": 52.53,
+            "end": 52.937,
+            "text": "under "
+          },
+          {
+            "start": 53.395,
+            "end": 53.891,
+            "text": "wheels"
+          }
+        ]
+      },
+      {
+        "start": 55.415,
+        "end": 59.165,
+        "text": "Hear the city breathing",
+        "translation": "听见城市的呼吸",
+        "words": [
+          {
+            "start": 55.415,
+            "end": 55.746,
+            "text": "Hear "
+          },
+          {
+            "start": 56.28,
+            "end": 56.576,
+            "text": "the "
+          },
+          {
+            "start": 57.145,
+            "end": 57.59,
+            "text": "city "
+          },
+          {
+            "start": 58.011,
+            "end": 58.6,
+            "text": "breathing"
+          }
+        ]
+      },
+      {
+        "start": 60.03,
+        "end": 63.78,
+        "text": "Through the turning fields",
+        "translation": "穿过转弯的田野",
+        "words": [
+          {
+            "start": 60.03,
+            "end": 60.451,
+            "text": "Through "
+          },
+          {
+            "start": 60.895,
+            "end": 61.191,
+            "text": "the "
+          },
+          {
+            "start": 61.761,
+            "end": 62.29,
+            "text": "turning "
+          },
+          {
+            "start": 62.626,
+            "end": 63.096,
+            "text": "fields"
+          }
+        ]
+      },
+      {
+        "start": 64.645,
+        "end": 68.395,
+        "text": "Every passing window",
+        "translation": "每一扇掠过的窗",
+        "words": [
+          {
+            "start": 64.645,
+            "end": 65.081,
+            "text": "Every "
+          },
+          {
+            "start": 65.799,
+            "end": 66.373,
+            "text": "passing "
+          },
+          {
+            "start": 66.953,
+            "end": 67.417,
+            "text": "window"
+          }
+        ]
+      },
+      {
+        "start": 69.261,
+        "end": 73.011,
+        "text": "Holds another sky",
+        "translation": "都藏着另一片天",
+        "words": [
+          {
+            "start": 69.261,
+            "end": 69.708,
+            "text": "Holds "
+          },
+          {
+            "start": 70.415,
+            "end": 70.873,
+            "text": "another "
+          },
+          {
+            "start": 71.568,
+            "end": 72.069,
+            "text": "sky"
+          }
+        ]
+      },
+      {
+        "start": 73.876,
+        "end": 77.626,
+        "text": "We could drive forever",
+        "translation": "我们可以一直向前",
+        "words": [
+          {
+            "start": 73.876,
+            "end": 74.209,
+            "text": "We "
+          },
+          {
+            "start": 74.742,
+            "end": 75.062,
+            "text": "could "
+          },
+          {
+            "start": 75.607,
+            "end": 76.107,
+            "text": "drive "
+          },
+          {
+            "start": 76.472,
+            "end": 77.029,
+            "text": "forever"
+          }
+        ]
+      },
+      {
+        "start": 78.492,
+        "end": 82.242,
+        "text": "Till the night runs dry",
+        "translation": "直到夜色耗尽",
+        "words": [
+          {
+            "start": 78.492,
+            "end": 78.873,
+            "text": "Till "
+          },
+          {
+            "start": 79.184,
+            "end": 79.479,
+            "text": "the "
+          },
+          {
+            "start": 79.876,
+            "end": 80.332,
+            "text": "night "
+          },
+          {
+            "start": 80.568,
+            "end": 81.091,
+            "text": "runs "
+          },
+          {
+            "start": 81.261,
+            "end": 81.703,
+            "text": "dry"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pale-blue",
+    "title": "PALE BLUE",
+    "artist": "Sora Minato",
+    "album": "The Quiet Coast",
+    "duration": 127.728,
+    "lyrics": [
+      {
+        "start": 6.697,
+        "end": 11.363,
+        "text": "Water on the shoreline",
+        "translation": "潮水贴着海岸",
+        "words": [
+          {
+            "start": 6.697,
+            "end": 7.058,
+            "text": "Water "
+          },
+          {
+            "start": 7.759,
+            "end": 8.139,
+            "text": "on "
+          },
+          {
+            "start": 8.822,
+            "end": 9.022,
+            "text": "the "
+          },
+          {
+            "start": 9.884,
+            "end": 10.73,
+            "text": "shoreline"
+          }
+        ]
+      },
+      {
+        "start": 13.363,
+        "end": 18.03,
+        "text": "Sky without a seam",
+        "translation": "天际没有缝隙",
+        "words": [
+          {
+            "start": 13.363,
+            "end": 13.888,
+            "text": "Sky "
+          },
+          {
+            "start": 14.426,
+            "end": 14.969,
+            "text": "without "
+          },
+          {
+            "start": 15.488,
+            "end": 15.696,
+            "text": "a "
+          },
+          {
+            "start": 16.551,
+            "end": 16.937,
+            "text": "seam"
+          }
+        ]
+      },
+      {
+        "start": 20.03,
+        "end": 24.697,
+        "text": "A letter set adrift",
+        "translation": "一封随波漂流的信",
+        "words": [
+          {
+            "start": 20.03,
+            "end": 20.238,
+            "text": "A "
+          },
+          {
+            "start": 21.092,
+            "end": 21.465,
+            "text": "letter "
+          },
+          {
+            "start": 22.155,
+            "end": 22.418,
+            "text": "set "
+          },
+          {
+            "start": 23.218,
+            "end": 23.705,
+            "text": "adrift"
+          }
+        ]
+      },
+      {
+        "start": 26.697,
+        "end": 31.363,
+        "text": "Inside a dream",
+        "translation": "落进一场梦里",
+        "words": [
+          {
+            "start": 26.697,
+            "end": 27.336,
+            "text": "Inside "
+          },
+          {
+            "start": 28.113,
+            "end": 28.321,
+            "text": "a "
+          },
+          {
+            "start": 29.53,
+            "end": 29.992,
+            "text": "dream"
+          }
+        ]
+      },
+      {
+        "start": 33.363,
+        "end": 38.03,
+        "text": "Pale blue on the horizon",
+        "translation": "地平线泛起淡蓝",
+        "words": [
+          {
+            "start": 33.363,
+            "end": 33.82,
+            "text": "Pale "
+          },
+          {
+            "start": 34.213,
+            "end": 34.713,
+            "text": "blue "
+          },
+          {
+            "start": 35.063,
+            "end": 35.443,
+            "text": "on "
+          },
+          {
+            "start": 35.913,
+            "end": 36.113,
+            "text": "the "
+          },
+          {
+            "start": 36.763,
+            "end": 37.482,
+            "text": "horizon"
+          }
+        ]
+      },
+      {
+        "start": 40.03,
+        "end": 44.697,
+        "text": "Salt upon the breeze",
+        "translation": "微风带着海盐",
+        "words": [
+          {
+            "start": 40.03,
+            "end": 40.678,
+            "text": "Salt "
+          },
+          {
+            "start": 41.092,
+            "end": 41.68,
+            "text": "upon "
+          },
+          {
+            "start": 42.155,
+            "end": 42.355,
+            "text": "the "
+          },
+          {
+            "start": 43.218,
+            "end": 43.621,
+            "text": "breeze"
+          }
+        ]
+      },
+      {
+        "start": 46.697,
+        "end": 51.363,
+        "text": "Keep a little silence",
+        "translation": "留下一点安静",
+        "words": [
+          {
+            "start": 46.697,
+            "end": 47.098,
+            "text": "Keep "
+          },
+          {
+            "start": 47.759,
+            "end": 47.967,
+            "text": "a "
+          },
+          {
+            "start": 48.822,
+            "end": 49.304,
+            "text": "little "
+          },
+          {
+            "start": 49.884,
+            "end": 50.463,
+            "text": "silence"
+          }
+        ]
+      },
+      {
+        "start": 53.363,
+        "end": 58.03,
+        "text": "Here beside the sea",
+        "translation": "就在这片海边",
+        "words": [
+          {
+            "start": 53.363,
+            "end": 53.747,
+            "text": "Here "
+          },
+          {
+            "start": 54.426,
+            "end": 54.999,
+            "text": "beside "
+          },
+          {
+            "start": 55.488,
+            "end": 55.688,
+            "text": "the "
+          },
+          {
+            "start": 56.551,
+            "end": 56.82,
+            "text": "sea"
+          }
+        ]
+      },
+      {
+        "start": 66.697,
+        "end": 71.363,
+        "text": "Footsteps in the shallows",
+        "translation": "脚步在浅滩回响",
+        "words": [
+          {
+            "start": 66.697,
+            "end": 67.464,
+            "text": "Footsteps "
+          },
+          {
+            "start": 67.759,
+            "end": 68.104,
+            "text": "in "
+          },
+          {
+            "start": 68.822,
+            "end": 69.022,
+            "text": "the "
+          },
+          {
+            "start": 69.884,
+            "end": 70.597,
+            "text": "shallows"
+          }
+        ]
+      },
+      {
+        "start": 73.363,
+        "end": 78.03,
+        "text": "Clouds above the pier",
+        "translation": "云停在栈桥上方",
+        "words": [
+          {
+            "start": 73.363,
+            "end": 74.022,
+            "text": "Clouds "
+          },
+          {
+            "start": 74.426,
+            "end": 74.837,
+            "text": "above "
+          },
+          {
+            "start": 75.488,
+            "end": 75.688,
+            "text": "the "
+          },
+          {
+            "start": 76.551,
+            "end": 76.967,
+            "text": "pier"
+          }
+        ]
+      },
+      {
+        "start": 80.03,
+        "end": 84.697,
+        "text": "Each wave softly answers",
+        "translation": "每一道浪轻轻回应",
+        "words": [
+          {
+            "start": 80.03,
+            "end": 80.462,
+            "text": "Each "
+          },
+          {
+            "start": 81.092,
+            "end": 81.496,
+            "text": "wave "
+          },
+          {
+            "start": 82.155,
+            "end": 82.805,
+            "text": "softly "
+          },
+          {
+            "start": 83.218,
+            "end": 84.015,
+            "text": "answers"
+          }
+        ]
+      },
+      {
+        "start": 86.697,
+        "end": 91.363,
+        "text": "I am here",
+        "translation": "我仍在这里",
+        "words": [
+          {
+            "start": 86.697,
+            "end": 87.06,
+            "text": "I "
+          },
+          {
+            "start": 88.113,
+            "end": 88.521,
+            "text": "am "
+          },
+          {
+            "start": 89.53,
+            "end": 89.913,
+            "text": "here"
+          }
+        ]
+      },
+      {
+        "start": 93.363,
+        "end": 98.03,
+        "text": "Pale blue on the horizon",
+        "translation": "地平线泛起淡蓝",
+        "words": [
+          {
+            "start": 93.363,
+            "end": 93.82,
+            "text": "Pale "
+          },
+          {
+            "start": 94.213,
+            "end": 94.713,
+            "text": "blue "
+          },
+          {
+            "start": 95.063,
+            "end": 95.443,
+            "text": "on "
+          },
+          {
+            "start": 95.913,
+            "end": 96.113,
+            "text": "the "
+          },
+          {
+            "start": 96.763,
+            "end": 97.482,
+            "text": "horizon"
+          }
+        ]
+      },
+      {
+        "start": 100.03,
+        "end": 104.697,
+        "text": "Light among the reeds",
+        "translation": "光穿过芦苇",
+        "words": [
+          {
+            "start": 100.03,
+            "end": 100.422,
+            "text": "Light "
+          },
+          {
+            "start": 101.092,
+            "end": 101.58,
+            "text": "among "
+          },
+          {
+            "start": 102.155,
+            "end": 102.355,
+            "text": "the "
+          },
+          {
+            "start": 103.218,
+            "end": 103.696,
+            "text": "reeds"
+          }
+        ]
+      },
+      {
+        "start": 106.697,
+        "end": 111.363,
+        "text": "Keep a little silence",
+        "translation": "留下一点安静",
+        "words": [
+          {
+            "start": 106.697,
+            "end": 107.098,
+            "text": "Keep "
+          },
+          {
+            "start": 107.759,
+            "end": 107.967,
+            "text": "a "
+          },
+          {
+            "start": 108.822,
+            "end": 109.304,
+            "text": "little "
+          },
+          {
+            "start": 109.884,
+            "end": 110.463,
+            "text": "silence"
+          }
+        ]
+      },
+      {
+        "start": 113.363,
+        "end": 118.03,
+        "text": "Here beside the sea",
+        "translation": "就在这片海边",
+        "words": [
+          {
+            "start": 113.363,
+            "end": 113.747,
+            "text": "Here "
+          },
+          {
+            "start": 114.426,
+            "end": 114.999,
+            "text": "beside "
+          },
+          {
+            "start": 115.488,
+            "end": 115.688,
+            "text": "the "
+          },
+          {
+            "start": 116.551,
+            "end": 116.82,
+            "text": "sea"
+          }
+        ]
+      }
+    ]
+  }
+]
